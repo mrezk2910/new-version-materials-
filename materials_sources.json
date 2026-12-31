@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "ملف مركزي لروابط CSV الخاصة بمواد الكليات/الأقسام. عدّل الروابط هنا بدون تحديث كود التطبيق. المفتاح يمكن أن يكون \"كلية|قسم\" أو \"كلية\" أو \"قسم\".",
+  "description": "Central materials CSV links manifest. Edit links here without app code update. Key can be college|section, college, or section. Leave value empty \"\" when no link yet.",
   "default": "https://raw.githubusercontent.com/mrezk2910/mnf-science-departments/refs/heads/main/DATA%20-%20Sheet1%20(1).csv",
   "colleges": {
     "علوم المنوفية": {
@@ -46,27 +46,96 @@
       "فيزياء وجيولوجيا": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics_and_Geology.csv",
       "Physics and geology": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics_and_Geology.csv"
     },
-
     "علوم بنها": {
-      "_default": ""
+      "_default": "",
+      "الرياضيات": "",
+      "الإحصاء": "",
+      "علوم الحاسب": "",
+      "إحصاء وعلوم حاسب": "",
+      "الكيمياء": "",
+      "كيمياء وفيزياء": "",
+      "كيمياء ونبات": "",
+      "كيمياء وحيوان": "",
+      "كيمياء وحشرات": "",
+      "كيمياء وجيولوجيا": "",
+      "الفيزياء": "",
+      "فيزياء ورياضيات": "",
+      "فيزياء وكيمياء": "",
+      "الجيولوجيا": "",
+      "النبات": "",
+      "علم الحيوان": "",
+      "علم الحشرات": "",
+      "الحوسبة والمعلوماتية الحيوية": "",
+      "الأدلة الجنائية": "",
+      "الميكروبيولوجيا والكيمياء الحيوية": "",
+      "علوم المواد النانومترية": "",
+      "البيولوجيا الجزيئية": "",
+      "جيولوجيا البترول والمعادن": ""
     },
     "علوم المنصورة": {
-      "_default": ""
+      "_default": "",
+      "Chemistry": "",
+      "Biochemistry": "",
+      "Chemistry and Botany": "",
+      "Geology": "",
+      "Chemistry and Zoology": "",
+      "Microbiology": "",
+      "Chemistry and Physics": "",
+      "Geophysics": "",
+      "Physics": "",
+      "Mathematics": "",
+      "Statistics and Computer Science": "",
+      "Petrochemicals and their applications": "",
+      "Chemistry and Forensics": "",
+      "Medical Physics": "",
+      "Applied Analysis in Biological Sciences": "",
+      "Biotechnology and Its Applications": "",
+      "Applied Biochemistry and Molecular Biology": ""
     },
     "علوم الأقصر": {
-      "_default": ""
+      "_default": "",
+      "العلوم الطبيعية": "",
+      "الأحياء العامة": "",
+      "الجيولوجيا العامة": "",
+      "الرياضيات": "",
+      "الفيزياء": "",
+      "الكيمياء": "",
+      "النبات والميكروبيولوجي": ""
     },
     "زراعة المنوفية": {
-      "_default": ""
+      "_default": "",
+      "الفرقة الاولي": "",
+      "الفرقة الثانية": "",
+      "علوم اراضي": "",
+      "المحاصيل": "",
+      "الانتاج الحيواني": ""
     },
     "تربية المنوفية": {
-      "_default": ""
+      "_default": "",
+      "الفيزياء": "",
+      "الكيمياء": "",
+      "الرياضيات": "",
+      "الحاسب الآلي": "",
+      "الفلسفة والاجتماع": "",
+      "التاريخ": "",
+      "الجغرافيا": ""
     },
     "تربية بنها": {
-      "_default": ""
+      "_default": "",
+      "التعليم الاساسي علوم": "",
+      "التعليم العام اللغة العربية": "",
+      "التعليم الاساسي اللغة العربية": "",
+      "التعليم العام الرياضيات": "",
+      "التعليم الاساسي الرياضيات": "",
+      "التعليم العام الكيمياء": "",
+      "التعليم العام الفيزياء": "",
+      "التعليم العام البيولوجيا": ""
     },
     "تربية نوعية أشمون": {
-      "_default": ""
+      "_default": "",
+      "تكنولوجيا التعليم": "",
+      "الاقتصاد المنزلي": "",
+      "الحاسب الآلي": ""
     }
   }
 }

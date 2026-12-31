@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "description": "ملف مركزي لروابط CSV الخاصة بمواد الكليات/الأقسام. عدّل الروابط هنا بدون تحديث كود التطبيق. المفتاح يمكن أن يكون \"كلية|قسم\" أو \"كلية\" أو \"قسم\".",
+  "default": "https://raw.githubusercontent.com/mrezk2910/mnf-science-departments/refs/heads/main/DATA%20-%20Sheet1%20(1).csv",
+  "colleges": {
+    "علوم المنوفية": {
+      "الرياضيات البحتة وعلوم الحاسب": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Pure_Mathematics_and_Computer_Science.csv",
+      "Pure mathematics and computer science": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Pure_Mathematics_and_Computer_Science.csv",
+      "الرياضيات البحتة وعلم الاحصاء": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Pure_Mathematics_and_Statistics.csv",
+      "Pure mathematics and statistics": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Pure_Mathematics_and_Statistics.csv",
+      "الفيزياء وعلوم الحاسب": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics_and_Computer_Science.csv",
+      "Physics and computer science": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics_and_Computer_Science.csv",
+      "الفيزياء وعلوم الليزر": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics_and_Laser_Sciences.csv",
+      "Physics and laser sciences": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics_and_Laser_Sciences.csv",
+      "الفيزياء": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics.csv",
+      "Physics": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics.csv",
+      "الرياضيات": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Mathematics.csv",
+      "Mathematics": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Mathematics.csv",
+      "الكيمياء": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry.csv",
+      "Chemistry": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry.csv",
+      "جيوفيزياء": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/geophysics.csv",
+      "Geophysics": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/geophysics.csv",
+      "النبات": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Plant.csv",
+      "Plant": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Plant.csv",
+      "الكيمياء والنبات": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Botany.csv",
+      "Chemistry and botany": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Botany.csv",
+      "ميكروبيولوجي": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Microbiology.csv",
+      "Microbiology": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Microbiology.csv",
+      "كيمياء وميكروبيولوجي": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Microbiology.csv",
+      "Chemistry and microbiology": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Microbiology.csv",
+      "الكيمياء والميكروبيولوجي": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Microbiology.csv",
+      "الجيولوجيا": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Geology.csv",
+      "Geology": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Geology.csv",
+      "الحيوان": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Animal.csv",
+      "Animal": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Animal.csv",
+      "الحشرات": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Insects.csv",
+      "Insects": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Insects.csv",
+      "كيمياء وحيوان": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Animals.csv",
+      "Chemistry and animals": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Animals.csv",
+      "كيمياء وحشرات": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Insects.csv",
+      "Chemistry and insects": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Insects.csv",
+      "كيمياء وجيولوجيا": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Geology.csv",
+      "Chemistry and geology": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Chemistry_and_Geology.csv",
+      "فيزياء وكيمياء": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics_and_Chemistry.csv",
+      "Physics and chemistry": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics_and_Chemistry.csv",
+      "فيزياء وجيولوجيا": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics_and_Geology.csv",
+      "Physics and geology": "https://raw.githubusercontent.com/mrezk2910/new-version-materials-/refs/heads/main/Physics_and_Geology.csv"
+    },
+
+    "علوم بنها": {
+      "_default": ""
+    },
+    "علوم المنصورة": {
+      "_default": ""
+    },
+    "علوم الأقصر": {
+      "_default": ""
+    },
+    "زراعة المنوفية": {
+      "_default": ""
+    },
+    "تربية المنوفية": {
+      "_default": ""
+    },
+    "تربية بنها": {
+      "_default": ""
+    },
+    "تربية نوعية أشمون": {
+      "_default": ""
+    }
+  }
+}
